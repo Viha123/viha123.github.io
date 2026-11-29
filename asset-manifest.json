@@ -1,8 +1,8 @@
 {
   "files": {
-    "main.css": "/static/css/main.77f5856b.css",
-    "main.js": "/static/js/main.424b43e1.js",
-    "static/js/787.80ed7d4f.chunk.js": "/static/js/787.80ed7d4f.chunk.js",
+    "main.css": "/static/css/main.1c99dab9.css",
+    "main.js": "/static/js/main.0bfb1f1e.js",
+    "static/js/453.310a4471.chunk.js": "/static/js/453.310a4471.chunk.js",
     "static/media/raytraceMultipleTextures.png": "/static/media/raytraceMultipleTextures.dc3020f70f4ff3b384e5.png",
     "static/media/ecomm.png": "/static/media/ecomm.599c6ebb3cbf11859d92.png",
     "static/media/profile2.jpg": "/static/media/profile2.23ddd58c55fefcf3f000.jpg",
@@ -34,12 +34,12 @@
     "static/media/icons8-css.svg": "/static/media/icons8-css.9f3c558409ff3da340bf7fbd344df243.svg",
     "static/media/icons8-html.svg": "/static/media/icons8-html.73eb9fb51acdcd37193b8f6d1c6c9c3b.svg",
     "index.html": "/index.html",
-    "main.77f5856b.css.map": "/static/css/main.77f5856b.css.map",
-    "main.424b43e1.js.map": "/static/js/main.424b43e1.js.map",
-    "787.80ed7d4f.chunk.js.map": "/static/js/787.80ed7d4f.chunk.js.map"
+    "main.1c99dab9.css.map": "/static/css/main.1c99dab9.css.map",
+    "main.0bfb1f1e.js.map": "/static/js/main.0bfb1f1e.js.map",
+    "453.310a4471.chunk.js.map": "/static/js/453.310a4471.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.77f5856b.css",
-    "static/js/main.424b43e1.js"
+    "static/css/main.1c99dab9.css",
+    "static/js/main.0bfb1f1e.js"
   ]
 }
