@@ -8,11 +8,11 @@ export default function Navbar () {
         <nav className='fixed top-0 w-full z-50 pt-10 pb-10 bg-zinc-900'>
             <ul className = "flex flex-row place-content-center">
 
-                <NavbarElement name = "Home" />
+                <NavbarElement name="Home" />
+                <NavbarElement name="Blog" />
+                <NavbarElement name = "About" />    
                 <NavbarElement name = "Projects" />
-                <NavbarElement name = "Skills" />
-                <NavbarElement name = "About" />
-                <NavbarElement name = "Blog" />
+                {/* <NavbarElement name = "Skills" /> */}
                 <NavbarElement name = "Contact" />
 
             </ul>

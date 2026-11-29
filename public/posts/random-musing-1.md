@@ -1,0 +1,8 @@
+---
+title: "Journey Before Destination.."
+date: "2026-11-28"
+excerpt: "Random Musing"
+tags: ["books", "musings"]
+---
+
+I'm a huge fan of Brandon Sanderson's work. If you aren't familiar with him, go check him out!  I always thought that I was a stickler for stories that have larger than life characters, where characters fight for each other. That is true, but I think what really pulls me into a story is the pursuit. It really is a journey, the destination is so minute compared to the infinite joy that pursuing the journey provides. The journey can be a line or a curve but it's made of infinitely many points, the destination is just one point in that plane. It's insane how much we focus on that destination point. Sanderson's quote, "Life before Death, Strength before Weakness and Journey before Destination" is one that I think about quite often, it certainly pulls you into the present, and allows you to look at your unique journey so far. There is a sense of intense pride, and that pride gives me immense confidence that what the future holds will be something that I can tackle. But fixating on the future or a random goal isn't what is going to get me there. It will always be the pursuit of the thing that will matter. It isn't about become  a master at the Guitar, or making a certain pace in a race, or achieving that promotion. It really is about doing the thing. Do the thing so that you can do more of the thing, and when that becomes the ultimate goal the destination becomes the journey. 

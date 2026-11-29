@@ -6,5 +6,21 @@
     "excerpt": "My running journey, progress and a look back.",
     "filename": "a-year-running.md",
     "tags": ["running"]
+  },
+    {
+    "id": 2,
+    "title": "The River is Waiting",
+    "date": "2026-11-28",
+    "excerpt": "Thoughts on 'The River is Waiting.' by Wally Lamb",
+    "filename": "the-river-is-waiting.md",
+    "tags": ["books"]
+  } ,
+  {
+    "id": 3,
+    "title": "Journey Before Destination..",
+    "date": "2026-11-28",
+    "excerpt": "Random Musing on one of my favorite Brandon Sanderson quotes",
+    "filename": "random-musing-1.md",
+    "tags": ["books", "musings"]
   }  
 ]
