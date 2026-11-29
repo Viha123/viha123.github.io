@@ -84,43 +84,23 @@ const Blog = () => {
             </p>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <div className="flex-row">
             {filteredPosts.map((post) => (
               <Link
                 key={post.id}
                 to={`/blog/${post.id}`}
                 className="block"
               >
-                <article className="bg-zinc-800 rounded-lg overflow-hidden shadow-lg hover:shadow-xl cursor-pointer transform hover:scale-105 transition-all duration-300">
-                  <div className="p-6">
-                    <h2 className="text-xl font-bold mb-3 text-peach-150">
+                <div className='grid grid-cols-7'>
+                  <p1 className="col-span-1 col-start-3 text-l mb-1 text-peach-150">
+                      {post.date}
+                  </p1>
+                  <p1 className="col-span-3 col-start-4 text-l mb-1 text-peach-150">
                       {post.title}
-                    </h2>
-                    <p className="text-gray-400 text-sm mb-3">
-                      {formatDate(post.date)}
-                    </p>
-                    <p className="text-gray-300 mb-4 line-clamp-3">
-                      {post.excerpt}
-                    </p>
-                    {post.tags && post.tags.length > 0 && (
-                      <div className="flex flex-wrap gap-1 mb-4">
-                        {post.tags.map((tag, index) => (
-                          <span
-                            key={index}
-                            className="px-2 py-1 bg-zinc-700 text-highlight-green text-xs rounded-full"
-                          >
-                            {tag}
-                          </span>
-                        ))}
-                      </div>
-                    )}
-                    <div className="text-peach-150 font-medium hover:underline">
-                      Read more →
-                    </div>
-                  </div>
-                </article>
+                  </p1>
+                </div>
               </Link>
-            ))}
+            )).reverse()}
           </div>
         )}
       </div>

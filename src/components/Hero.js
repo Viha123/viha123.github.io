@@ -1,4 +1,6 @@
 import React from "react";
+// import '@webtui/css/components/button.css'
+
 // import Typist from 'react-typist';
 // import ReactDOM from "react-dom/client";
 export default function Hero() {
@@ -20,10 +22,12 @@ after:absolute after:inset-0 after:w-[0.125em] after:animate-caret
 after:bg-black"
         >
           &#128075; Hello, I am Viha Shah!
+          {/* <button>Say HI!</button> */}
         </h1>
 
         {/* <h2 className="font-mono">&#128075; Hello, I am Viha Shah!</h2> */}
         <h2 className="font-mono">&#x1F4BB; I am a Software Developer</h2>
+        {/* { <h2> Welcome to my little spot on teh  </h2>} */}
         {/* <h2 className="font-mono">&#x1F4DA; I am passionate about learning</h2> */}
       </div>
       <div

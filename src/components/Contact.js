@@ -10,8 +10,6 @@ const Contact = () => {
       {/* <CircularProgress value={60}/> */}
       <p className="w-[60vw] mt-[2%]">
         I would love to collaborate on exciting projects and learn new things.
-        I'm also looking for internships for Fall 2025. Please reach out to
-        me!
         <br />
         <br />
         <p className="text-peach-150 transform transition duration-500 ease-in-out hover:scale-105">
@@ -24,6 +22,17 @@ const Contact = () => {
             <strong>
               <a href="https://github.com/Viha123" target="_blank">
                 Viha123
+              </a>
+            </strong>
+          </u>
+        </p>
+        <br/>
+        <p className="text-peach-150 transform transition duration-500 ease-in-out hover:scale-105">
+          📚 GoodReads:
+          <u>
+            <strong>
+              <a href="https://www.goodreads.com/user/show/71597000-viha" target="_blank">
+                Viha
               </a>
             </strong>
           </u>

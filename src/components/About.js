@@ -6,7 +6,7 @@ const About = () => {
             <h1 className="mt-[5vh] text-4xl text-peach-150">About Me!</h1>
             {/* <CircularProgress value={60}/> */}
             <p className='w-[60vw] mt-[2%]'>
-                Hello, I'm Viha, a Software Engineer working at Shield! 
+                Hello, I'm Viha, welcome to my corner of the Internet.
                 I'm interested in <strong className = "text-peach-150"> embedded systems, computer science and solving problems in general </strong>. 
                 <br/>
                 I finished my bachelors in Computer Science from San Jose State University in 2022, I was involved in the <strong className='text-peach-150'>SJSU Robotics Club</strong>, where I was the Controls Lead. 
@@ -25,6 +25,10 @@ const About = () => {
                 <br/>
 
             </p>
+            <div>
+                <h2>Current song stuck in my head: </h2>
+                <iframe data-testid="embed-iframe" style={{borderRadius: '12px'}} src="https://open.spotify.com/embed/track/5HNCy40Ni5BZJFw1TKzRsC?utm_source=generator&theme=0&si=76c2b066c8bf4d88" width="100%" height="152" frameBorder="0" allowfullscreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+            </div>
         </div>
     );
 };

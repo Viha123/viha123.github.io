@@ -80,7 +80,6 @@ const BlogPost = () => {
           ← Back to Blog
         </button>
         
-        <article className="bg-zinc-800 rounded-lg p-8">
           <header className="mb-8">
             <h1 className="text-4xl font-bold mb-4 text-peach-150">
               {post.title}
@@ -181,7 +180,6 @@ const BlogPost = () => {
               </div>
             </footer>
           )}
-        </article>
       </div>
     </div>
   );
