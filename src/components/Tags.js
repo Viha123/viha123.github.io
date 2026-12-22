@@ -1,4 +1,4 @@
-import React from 'react';
+import React from "react";
 
 const Tags = ({ posts, selectedTag, onTagSelect }) => {
   // Safely extract all unique tags with their post counts
@@ -7,9 +7,9 @@ const Tags = ({ posts, selectedTag, onTagSelect }) => {
   }
 
   const tagCounts = {};
-  posts.forEach(post => {
+  posts.forEach((post) => {
     if (post.tags && Array.isArray(post.tags)) {
-      post.tags.forEach(tag => {
+      post.tags.forEach((tag) => {
         tagCounts[tag] = (tagCounts[tag] || 0) + 1;
       });
     }
@@ -20,20 +20,22 @@ const Tags = ({ posts, selectedTag, onTagSelect }) => {
 
   return (
     <div className="mb-8">
-      <h3 className="text-xl font-semibold mb-4 text-peach-150">Filter by Tags:</h3>
+      <h3 className="text-xl font-semibold mb-4 text-peach-150">
+        Filter by Tags:
+      </h3>
       <div className="flex flex-wrap gap-2">
         {/* All posts button */}
         <button
           onClick={() => onTagSelect(null)}
           className={`px-3 py-1 rounded-full text-sm font-medium transition-colors ${
             selectedTag === null
-              ? 'bg-peach-150 text-zinc-900'
-              : 'bg-zinc-700 text-white hover:bg-zinc-600'
+              ? "bg-ctp-base text-ctp-sapphire"
+              : "bg-zinc-700 text-white hover:bg-zinc-600"
           }`}
         >
           All Posts ({totalPosts})
         </button>
-        
+
         {/* Individual tag buttons */}
         {allTags.map((tag) => (
           <button
@@ -41,8 +43,8 @@ const Tags = ({ posts, selectedTag, onTagSelect }) => {
             onClick={() => onTagSelect(tag)}
             className={`px-3 py-1 rounded-full text-sm font-medium transition-colors ${
               selectedTag === tag
-                ? 'bg-peach-150 text-zinc-900'
-                : 'bg-zinc-700 text-highlight-green hover:bg-zinc-600'
+                ? "bg-ctp-base text-ctp-sapphire"
+                : "bg-zinc-700 text-highlight-green hover:bg-zinc-600"
             }`}
           >
             {tag} ({tagCounts[tag]})

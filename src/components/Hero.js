@@ -7,7 +7,7 @@ export default function Hero() {
   return (
     <div
       id="big-container"
-      className="bg-peach-50 rounded-md w-[50vw] h-[50vh] flex flex-row place-content-center align-middle transform transition duration-500 hover:scale-125 hover:bg-peach-50"
+      className="text-ctp-text rounded-md w-[50vw] h-[50vh] flex flex-row place-content-center align-middle "
     >
       <div
         id="left-part"
@@ -17,7 +17,7 @@ export default function Hero() {
         <h1
           class="relative w-[max-content] font-mono
 before:absolute before:inset-0 before:animate-typewriter
-before:bg-peach-50
+before:bg-ctp-base
 after:absolute after:inset-0 after:w-[0.125em] after:animate-caret
 after:bg-black"
         >
@@ -26,15 +26,15 @@ after:bg-black"
         </h1>
 
         {/* <h2 className="font-mono">&#128075; Hello, I am Viha Shah!</h2> */}
-        <h2 className="font-mono">&#x1F4BB; I am a Software Developer</h2>
-        {/* { <h2> Welcome to my little spot on teh  </h2>} */}
+        {/* <h2 className="font-mono">&#x1F4BB; I am a Software Developer</h2> */}
+        {<h2> Welcome to my corner of the internet </h2>}
         {/* <h2 className="font-mono">&#x1F4DA; I am passionate about learning</h2> */}
       </div>
       <div
         id="right-part"
         className="w-[50%] flex flex-row place-content-center items-center"
       >
-        <div className="w-[75%] h-[75%] border-zinc-900 rounded-full border-2 bg-red-600">
+        <div className="w-[75%] h-[75%] bg-ctp-crust rounded-full">
           <img
             className="w-full h-full object-cover rounded-full overflow-hidden"
             src={require("../images/profile2.jpg")}

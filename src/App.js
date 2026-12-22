@@ -8,7 +8,7 @@ import BlogPost from "./components/BlogPost";
 function App() {
   return (
     <Router>
-      <div className="bg-zinc-900 text-white font-mono scroll-smooth">
+      <div className="bg-ctp-crust text-white font-mono scroll-smooth">
         <Navbar />
         <Routes>
           <Route path="/" element={<HomePage />} />

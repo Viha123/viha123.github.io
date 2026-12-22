@@ -5,7 +5,7 @@ export default function Navbar () {
     return (
         <header>
         {/* <input type="checkbox" id = "nav-toggle" class = "nav-toggle"></input> */}
-        <nav className='fixed top-0 w-full z-50 pt-10 pb-10 bg-zinc-900'>
+        <nav className='fixed top-0 w-full z-50 pt-10 pb-10 bg-ctp-crust text-ctp-text'>
             <ul className = "flex flex-row place-content-center">
 
                 <NavbarElement name="Home" />

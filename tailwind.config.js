@@ -62,5 +62,12 @@ module.exports = {
 
     },
   },
-  plugins: [],
+  plugins: [
+     require("@catppuccin/tailwindcss")({
+      // Optional: prefix all Catppuccin classes (e.g., bg-ctp-base)
+      prefix: "ctp",
+      // Sets Mocha as the default palette without needing a wrapper class
+      defaultFlavour: "mocha",
+    }),
+  ],
 }
